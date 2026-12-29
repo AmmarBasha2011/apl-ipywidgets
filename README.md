@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة ipywidgets للغة APL
 
 عناصر تفاعلية للدفاتر. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ipywidgets`.
